@@ -1,12 +1,12 @@
 name: Post welcome comment
 on:
   pull_request:
-    types: [opend]
-  permissions:
+    types: [opened]
+permissions:
     pull-requests: write
-  jobs:
+jobs:
     welcome:
-      name: Post welcom comment
+      name: Post welcome comment
       runs-on: ubuntu-latest
       steps:
         - run: gh pr comment "$PR_URL" --body "Welcome to the repository!"
