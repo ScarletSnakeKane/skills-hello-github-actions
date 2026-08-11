@@ -4,3 +4,7 @@ on:
     types: [opend]
   permissions:
     pull-requests: write
+  jobs:
+    welcome:
+      name: Post welcom comment
+      runs-on: ubuntu-latest
